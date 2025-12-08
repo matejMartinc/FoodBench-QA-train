@@ -1,0 +1,114 @@
+{
+  "ner": {
+    "average_recognition_rate": 1.0,
+    "overall_recognition_rate": 1.0,
+    "total_ground_truth_entities": 7723,
+    "total_predicted_entities": 7723,
+    "total_recognized_entities": 7723,
+    "missing_entities": 0
+  },
+  "entity_linking": {
+    "hansard_links": {
+      "ontology": "hansard_links",
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "weighted": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "statistics": {
+        "total_ground_truth_links": 1144,
+        "total_predicted_links": 1144,
+        "correct_predictions": 1144,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "num_cases": 915
+      },
+      "multi_tag_statistics": {
+        "entities_with_multiple_tags_gt": 4259,
+        "entities_with_multiple_tags_pred": 4259,
+        "total_entities_gt": 7526,
+        "total_entities_pred": 7526,
+        "avg_tags_per_entity_gt": 0.1520063778899814,
+        "avg_tags_per_entity_pred": 0.1520063778899814
+      }
+    },
+    "foodon_links": {
+      "ontology": "foodon_links",
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "weighted": {
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "statistics": {
+        "total_ground_truth_links": 0,
+        "total_predicted_links": 0,
+        "correct_predictions": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "num_cases": 915
+      },
+      "multi_tag_statistics": {
+        "entities_with_multiple_tags_gt": 0,
+        "entities_with_multiple_tags_pred": 0,
+        "total_entities_gt": 0,
+        "total_entities_pred": 0,
+        "avg_tags_per_entity_gt": 0,
+        "avg_tags_per_entity_pred": 0
+      }
+    },
+    "snomedct_links": {
+      "ontology": "snomedct_links",
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "weighted": {
+        "precision": 0,
+        "recall": 0,
+        "f1_score": 0
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+      },
+      "statistics": {
+        "total_ground_truth_links": 0,
+        "total_predicted_links": 0,
+        "correct_predictions": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "num_cases": 915
+      },
+      "multi_tag_statistics": {
+        "entities_with_multiple_tags_gt": 0,
+        "entities_with_multiple_tags_pred": 0,
+        "total_entities_gt": 0,
+        "total_entities_pred": 0,
+        "avg_tags_per_entity_gt": 0,
+        "avg_tags_per_entity_pred": 0
+      }
+    }
+  }
+}
